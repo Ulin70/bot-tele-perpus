@@ -31,7 +31,7 @@ kloning : "https://github.com/Ulin70/bot-tele-perpus.git"
 ### 2. Pasang Token
 Buka `bot.js`, ganti baris:
 ```js
-const BOT_TOKEN = "8620907281:AAFY5XilTC0VuWkqMALm7C-n9-eYnbLFWR8";
+const BOT_TOKEN = "ISI_TOKEN_BOT_TELEGRAM_KAMU_DI_SINI";
 ```
 dengan token aslimu:
 ```js
